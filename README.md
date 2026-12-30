@@ -6,7 +6,7 @@
 
 A pixel-art city smasher that runs in your browser. Nothing to install.
 
-[![Play now](https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-in%20your%20browser-2ea44f?style=for-the-badge)](https://creative-shame.github.io/play-ufo-rampage/)
+<a href="https://creative-shame.github.io/play-ufo-rampage/"><img src="media/play-button.png" alt="Play now" width="240"></a>
 
 [![Gameplay: the UFO lasers Seattle, fights a giant lobster in Boston and turns giant in New York](media/gameplay.gif)](https://creative-shame.github.io/play-ufo-rampage/)
 
