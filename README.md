@@ -67,3 +67,9 @@ Progress is saved in your browser. On the title screen, <kbd>A</kbd> and <kbd>D<
 ## About this repository
 
 This repository holds the browser demo build, not the source project. The game is made with [Godot](https://godotengine.org). Licenses for the engine and the font are in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
+
+## Copyright
+
+© 2026 Creative-Shame. All rights reserved.
+
+You're welcome to play the game and share the link. Please don't copy, change or repost the game, its art, its sounds or its code without permission. The engine and the font belong to their own makers and keep their own licenses.
