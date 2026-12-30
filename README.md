@@ -6,11 +6,16 @@
 
 A pixel-art city smasher that runs in your browser. Nothing to install.
 
+**DEMO BUILD**
+
 <a href="https://creative-shame.github.io/play-ufo-rampage/"><img src="media/play-button.png" alt="Play now" width="240"></a>
 
 [![Gameplay: the UFO lasers Seattle, fights a giant lobster in Boston and turns giant in New York](media/gameplay.gif)](https://creative-shame.github.io/play-ufo-rampage/)
 
 </div>
+
+> [!NOTE]
+> **This is a demo build.** The game is still in development, so levels, art and difficulty may change.
 
 ## About the game
 
@@ -61,4 +66,4 @@ Progress is saved in your browser. On the title screen, <kbd>A</kbd> and <kbd>D<
 
 ## About this repository
 
-This repository holds the finished browser build, not the source project. The game is made with [Godot](https://godotengine.org). Licenses for the engine and the font are in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
+This repository holds the browser demo build, not the source project. The game is made with [Godot](https://godotengine.org). Licenses for the engine and the font are in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
