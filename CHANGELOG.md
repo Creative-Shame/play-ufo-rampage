@@ -2,6 +2,13 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.1.3 (2026-12-30)
+- Pedestrians no longer jump in front of parked cars when they talk. Only their speech bubble is on top now.
+- Everything on the street has one clear order from back to front: buildings, trees, people, parked cars, police and army cars, officers, smoke, the UFO, bullets, speech bubbles.
+- Officers and soldiers stand in front of their cars, on the road.
+- The speech bubble of the freed saucer in Washington shows up above it, where it was often off the screen.
+- People you pull up with the tractor beam give 10 health instead of 5.
+
 ## 0.1.2 (2026-12-30)
 - Energy cells only appear once the army shows up, from San Francisco on
 
