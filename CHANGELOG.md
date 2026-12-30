@@ -2,6 +2,12 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.1.5 (2026-12-30)
+- The background moves only side to side now. It no longer goes up and down when you climb or dive.
+
+## 0.1.4 (2026-12-30)
+- All pedestrians walk on the sidewalk now, none on the kerb or at the edge of the road.
+
 ## 0.1.3 (2026-12-30)
 - Pedestrians no longer jump in front of parked cars when they talk. Only their speech bubble is on top now.
 - Everything on the street has one clear order from back to front: buildings, trees, people, parked cars, police and army cars, officers, smoke, the UFO, bullets, speech bubbles.
