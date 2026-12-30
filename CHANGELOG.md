@@ -2,6 +2,9 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.1.2 (2026-12-30)
+- Energy cells only appear once the army shows up, from San Francisco on
+
 ## 0.1.1 (2026-12-30)
 - The title screen shows the version number
 - From now on every build has its own number and a list of what changed
