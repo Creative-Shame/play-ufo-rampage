@@ -1,15 +1,64 @@
+<div align="center">
+
 # UFO Rampage
 
-**[Play it in your browser](https://creative-shame.github.io/play-ufo-rampage/)**
+**You are the UFO. The city had it coming.**
 
-Fly a UFO, flatten the city. Best on a computer with a mouse and keyboard.
+A pixel-art city smasher that runs in your browser. Nothing to install.
 
-| Control | What it does |
+[![Play now](https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-in%20your%20browser-2ea44f?style=for-the-badge)](https://creative-shame.github.io/play-ufo-rampage/)
+
+[![Gameplay: the UFO lasers Seattle, fights a giant lobster in Boston and turns giant in New York](media/gameplay.gif)](https://creative-shame.github.io/play-ufo-rampage/)
+
+</div>
+
+## About the game
+
+Fly across the USA from Seattle to New York and bring down every building on the way. Walls blow open, floors buckle and towers come down piece by piece. The locals have opinions about it, and so does the army.
+
+- **12 cities and 90 levels**, each city with its own landmarks, people and weather
+- **Buildings that really break**, with rooms inside and floors that give way under too much weight
+- **6 boss fights** against Dr. Doomscroll, a mad scientist with a new war machine every time
+- **Growing resistance**, from patrol cars and SWAT to jeeps, helicopters, tanks and drones
+- **City tricks**, such as electric kites in Philadelphia and a giant UFO in New York
+
+## The cities
+
+| | |
+|:---:|:---:|
+| ![The UFO brings down a tower in Seattle](media/seattle.png)<br>**Seattle** | ![The UFO over foggy San Francisco at night](media/san-francisco.png)<br>**San Francisco** |
+| ![The UFO beside a gold tower in Las Vegas](media/las-vegas.png)<br>**Las Vegas** | ![The UFO lasers a tank in Chicago](media/chicago.png)<br>**Chicago** |
+| ![Lightning strikes the street in Philadelphia](media/philadelphia.png)<br>**Philadelphia** | ![The UFO and a small wingman saucer over Washington](media/washington.png)<br>**Washington** |
+| ![Explosions on a Baltimore street](media/baltimore.png)<br>**Baltimore** | ![A giant UFO in the rain in New York](media/new-york.png)<br>**New York** |
+
+Also on the route: Portland, Los Angeles, Detroit and Boston.
+
+## The bosses
+
+| | |
+|:---:|:---:|
+| ![A giant pink donut robot](media/boss-doughminator.png)<br>**The Doughminator**, Portland | ![A giant walking film camera](media/boss-directors-cut.png)<br>**Director's Cut**, Los Angeles |
+| ![A flying deep-dish pizza machine](media/boss-deep-dish.png)<br>**The Deep Dish**, Chicago | ![A giant mechanical lobster](media/boss-big-pincher.png)<br>**The Big Pincher**, Boston |
+
+Two more are waiting in Washington and New York.
+
+## Controls
+
+You need a mouse and keyboard.
+
+| Input | Action |
 |---|---|
-| WASD or arrow keys | Fly |
-| Shift | Boost |
-| Mouse, hold left click | Aim and fire the laser |
-| Hold right click | Tractor beam |
-| R / Esc / M / N | Restart block / pause / mute / skip block |
+| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrow keys | Fly |
+| <kbd>Shift</kbd> | Boost |
+| Mouse, hold left button | Aim and fire the laser |
+| Hold right button | Tractor beam: beam people up to regain health |
+| <kbd>Esc</kbd> | Pause |
+| <kbd>R</kbd> | Restart the level |
+| <kbd>N</kbd> | Skip to the next level |
+| <kbd>M</kbd> | Mute |
 
-This repository holds only the finished browser build. See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) for the engine and font.
+Progress is saved in your browser. On the title screen, <kbd>A</kbd> and <kbd>D</kbd> pick any level you have reached.
+
+## About this repository
+
+This repository holds the finished browser build, not the source project. The game is made with [Godot](https://godotengine.org). Licenses for the engine and the font are in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
