@@ -2,6 +2,16 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.3.5 (2026-12-31)
+- The blast wave of the mega beam throws the people around the building through the air. They tumble, bounce, get up and run on, so you can still beam them up.
+- A few more people on every level: 14 instead of 11.
+- The mega beam container drops 1 time in 10 instead of 1 in 15.
+
+## 0.3.4 (2026-12-31)
+- The map between the cities is more polished: real coastlines, finer pixels, and new mountains, forests, farmland, desert, rivers and state borders. Every city is where it was.
+- Each city on the map has its own small skyline with a landmark. It burns once the city has fallen.
+- On the map the UFO flies a little higher with a shadow below it, the target ring lies on the ground, and the text bars have a thin gold edge.
+
 ## 0.3.3 (2026-12-31)
 - Every game starts with 1 mega beam already on board.
 - The mega beam container can drop from the very first level on, still 1 time in 15. Energy cells and force fields still start in San Francisco.
