@@ -6,7 +6,7 @@
 
 A pixel-art city smasher that runs in your browser. Nothing to install.
 
-**DEMO BUILD 0.3.2** · [What changed](CHANGELOG.md)
+**DEMO BUILD 0.3.3** · [What changed](CHANGELOG.md)
 
 <a href="https://creative-shame.github.io/play-ufo-rampage/"><img src="media/play-button.png" alt="Play now" width="240"></a>
 
@@ -57,7 +57,7 @@ You need a mouse and keyboard.
 | <kbd>Shift</kbd> | Boost |
 | Mouse, hold left button | Aim and fire the laser |
 | Hold right button | Tractor beam: beam people up to regain health |
-| <kbd>Space</kbd> | Mega beam: destroys the building below you in one shot (find the blue containers, from San Francisco on) |
+| <kbd>Space</kbd> | Mega beam: destroys the building below you in one shot (you start with one, blue containers hold more) |
 | <kbd>Esc</kbd> | Pause |
 | <kbd>R</kbd> | Restart the level |
 | <kbd>N</kbd> | Skip to the next level |

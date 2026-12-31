@@ -2,6 +2,10 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.3.3 (2026-12-31)
+- Every game starts with 1 mega beam already on board.
+- The mega beam container can drop from the very first level on, still 1 time in 15. Energy cells and force fields still start in San Francisco.
+
 ## 0.3.2 (2026-12-31)
 - The tank's tracks and wheels roll now. They turn as fast as the tank drives, stop when it stops and turn back when it backs up.
 - The tank has new tracks with light and dark links and six spoked wheels. Its hull, size, health and weapons are the same.
