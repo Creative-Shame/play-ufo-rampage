@@ -2,6 +2,21 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.3.2 (2026-12-31)
+- The tank's tracks and wheels roll now. They turn as fast as the tank drives, stop when it stops and turn back when it backs up.
+- The tank has new tracks with light and dark links and six spoked wheels. Its hull, size, health and weapons are the same.
+
+## 0.3.1 (2026-12-31)
+- The force field is one closed bubble now. Its circle has no gaps any more, and the hexagons join up with each other and with the circle.
+- The hexagon pattern is finer and lights up brighter when something hits.
+- While the force field is on, the countdown of the supercharged laser or the giant UFO colours the circle of the field, instead of drawing a second ring next to it.
+
+## 0.3.0 (2026-12-31)
+- New: the force field. Destroyed buildings give up a violet container 1 time in 15, from San Francisco on. The field round the UFO blocks 50 damage, which is half a health bar, and then bursts.
+- A thin violet line under the health bar shows what is left of the field. It has no time limit and goes along to the next level. Another container makes a worn field whole again.
+- New: from Washington on, destroyed buildings drop the key from Philadelphia's kites 1 time in 10. It supercharges the laser for 7 seconds, as the kites do.
+- The last sparks of a mega beam container that nobody took are blue now, not green.
+
 ## 0.2.2 (2026-12-31)
 - You can carry 3 mega beams at most (it was 4).
 - Each mega beam takes 10% of a boss that is next to the building, and the falling walls take nothing on top. Buildings still fall in one shot.
