@@ -2,6 +2,14 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.2.2 (2026-12-31)
+- You can carry 3 mega beams at most (it was 4).
+- Each mega beam takes 10% of a boss that is next to the building, and the falling walls take nothing on top. Buildings still fall in one shot.
+
+## 0.2.1 (2026-12-31)
+- The container with mega beams is a third smaller.
+- You can carry 4 mega beams at most. With 3 you get one more from a container, and with 4 no new containers drop.
+
 ## 0.2.0 (2026-12-30)
 - New: the mega beam. Destroyed buildings give up a blue container 1 time in 15, from San Francisco on. Each one holds 2 shots.
 - Space fires one shot straight down and destroys the building under the UFO. The UFO hangs still and can't be hurt while it fires. Over an empty street the shot is kept.
