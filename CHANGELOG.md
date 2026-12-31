@@ -2,6 +2,14 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.2.0 (2026-12-30)
+- New: the mega beam. Destroyed buildings give up a blue container 1 time in 15, from San Francisco on. Each one holds 2 shots.
+- Space fires one shot straight down and destroys the building under the UFO. The UFO hangs still and can't be hurt while it fires. Over an empty street the shot is kept.
+- The shots left are shown under the health bar, and go along to the next level. Bosses only take a small hit from it.
+- Tanks have 15% less health.
+- All other enemy vehicles have 25% less health: police cars, SWAT vans, jeeps, helicopters and drones.
+- Space is on the list of controls on the title screen.
+
 ## 0.1.6 (2026-12-30)
 - The background moves the way it did in 0.1.4 again, side to side and a little up and down.
 
