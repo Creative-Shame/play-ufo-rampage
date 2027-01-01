@@ -2,6 +2,31 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.7.2 (2027-01-01)
+- Bricks, dust and car parts now fall behind the burnt wrecks and the parked cars, not over them. Only the order things are drawn in changed.
+
+## 0.7.1 (2027-01-01)
+- Tanks leave a burnt-out wreck behind too: the turret blown loose, the gun drooping and a track off. It burns, smokes and stays like the cars do.
+
+## 0.7.0 (2027-01-01)
+- Burnt wrecks on the street.
+- Every car, van and truck that blows up leaves a burnt-out wreck behind: parked cars, police cars, SWAT vans, army jeeps, racers, and the special vehicles of each city.
+- A wreck burns for a few seconds, smokes for a while and stays until the level is over. The UFO, the traffic and the people pass it freely.
+- Another explosion on the same spot blows the old wreck to bits, so they don't pile up.
+
+## 0.6.2 (2027-01-01)
+- People who look out of their windows only fall when the damage is near them, within about three floors up, down or to the side. Hit one end of a long building and whoever is at the other end stays. The time they hold on is the same as before.
+
+## 0.6.1 (2027-01-01)
+- People who look out of their windows hold on longer. A tap with the laser is not enough any more: their building has to take about 1 to 1.5 seconds of laser first. If you hit their own window, they still fall at once.
+
+## 0.6.0 (2027-01-01)
+- People in the windows, and dust from the road.
+- Some people look out of their windows and watch the UFO. Start hitting their building and they fall out.
+- There are fewer shadow figures behind the windows. They stay inside until their own part of the building is hit, then they fall out too.
+- Whoever falls out lands on the sidewalk, gets up and runs on. They can be beamed up for health like everyone else. The laser spares them until they land.
+- The laser kicks up dust where it hits the road.
+
 ## 0.5.9 (2027-01-01)
 - The map before Seattle says PART ONE: THE USA too, like the title screen.
 
