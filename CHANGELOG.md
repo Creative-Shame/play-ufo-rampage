@@ -2,6 +2,13 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.5.6 (2027-01-01)
+- Opening: after the crash the UFO is a real wreck, broken in two with smashed glass and loose wires.
+- Opening: the fish hangs on the line by its mouth, and the alien has both legs while fishing.
+- Opening: the birthday, the presents and the trapdoor take place in the doctor's lab, which is also behind the brain blueprint.
+- Opening: on the couch the alien and Dr. Doomscroll sit side by side and face you.
+- Nothing changed in how the game plays.
+
 ## 0.5.5 (2027-01-01)
 - The lettering on a SWAT van that faces left reads SWAT, no longer back to front.
 
