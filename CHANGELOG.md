@@ -2,6 +2,60 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.5.5 (2027-01-01)
+- The lettering on a SWAT van that faces left reads SWAT, no longer back to front.
+
+## 0.5.4 (2027-01-01)
+- Debris stays behind the enemies: bricks, dust and smoke from a building are now drawn behind SWAT vans, jeeps, tanks, police cars, officers, helicopters and bosses, no longer over them. Only the drawing order changed.
+
+## 0.5.3 (2027-01-01)
+- Animals run off: once an animal is alerted it runs until it is off the screen. That now goes for the dogs, the sea lion and the squirrels too; the dogs and the sea lion bark once before they go.
+- Most animals run a little faster, so that they are really gone.
+- More birds: about two flocks on a level instead of one. They behave as before.
+
+## 0.5.2 (2027-01-01)
+- Chicago has its own blues song, Lake Effect Blues, and the big band plays only in Las Vegas.
+- More animals that react to the UFO, like the birds: cats on roofs that leap off, a dog that runs along under you and barks, squirrels that hide in their tree and butterflies around the flowers.
+- Rabbits in Las Vegas and a sea lion in San Francisco. Some things have somebody living in them who runs off when they break: lobsters and crabs in their traps, rats in New York's trash bags, now and then a raccoon or a cat in a bin.
+- No animal is ever hurt. They give no points or health and can't be beamed up. None of the new ones are on the boss blocks.
+- Two new quiet sounds: a bark and a meow.
+
+## 0.5.1 (2027-01-01)
+- Broken tanks also let out the brewery's beer, the coffee of the giant cup, the Fizz Tower's soda, the chili bowl, the lobster tank and the sludge at the steel mill. Water on hot lava hisses away.
+- City Hall has an attic under its roof instead of an office.
+- Broken hydrants shoot water up in the air for a few seconds.
+- The small pieces that fly off a building knock people over, bigger lumps crush them, and parked cars get dented until they blow up. Fuel trucks, fireworks carts and the secret trucks are not set off by them, and police and army don't get hurt by them.
+- A few more things on the streets: benches, bins, mailboxes, newspaper boxes, parking meters and flowers everywhere, and two or three things only one city has, like lobster traps in Boston or hot dog carts in Chicago. They break at a touch and don't hurt the UFO.
+- Pigeons, or gulls by the sea, sit on some roofs and fly off when you come near.
+
+## 0.5.0 (2026-12-31)
+- The game has music: a retro song for every two cities, a theme for all boss fights, and a relaxed song on the main menu. The news, the map and the story stay quiet.
+- Options with a volume for music and one for sound effects, on the main menu (button at the bottom left, or O) and in the pause menu. The game remembers them.
+
+## 0.4.3 (2026-12-31)
+- When the furnace of the Detroit steel mill breaks open, molten iron pours out. It melts its way down the wall and makes a glowing pool on the street that melts people, parked cars, lamps and trees, burns soldiers, jeeps and tanks, and sets off fuel tankers. After about eight seconds it has cooled and crumbles away. The UFO is safe from it.
+- Broken water tanks on the roofs spill their water down the building and onto the street, and so does the big window of the aquarium in Baltimore. It splashes and leaves a puddle, but hurts nobody.
+- Both only run out through the holes that are there, and the tank behind the broken wall is really empty afterwards.
+- People turn around in front of molten iron. For everyone it catches somebody new runs in, and it gives no points for them.
+- Two new sounds: pouring water and bubbling iron.
+
+## 0.4.2 (2026-12-31)
+- The whole building no longer flashes up for a moment when a section breaks off or a building falls.
+- Falling debris now crushes the people under it and wrecks parked cars, lamps and trees. For everyone crushed somebody new runs in, so there is as much health around as before.
+- Chimneys, water tanks, signs, giant food, spires, domes, the big tire and other solid things no longer have rooms inside. You see soot, water, steel, beams or rubber instead. All buildings with real rooms look the same as before.
+
+## 0.4.1 (2026-12-31)
+- Both story cutscenes are completely new: a comic book that moves, made with the game's own look. Black pages, panels that slide in, speech balloons and big sound words. The opening is 1:27 long, the ending 1:07.
+- The friendship is acted out now: soup at the food cart, video games on the couch, fishing from the duck boat.
+- The jar just says ALIEN BRAIN, and when the doctor drops through the trapdoor he shouts YOU'LL NEVER CATCH ME!
+- A click turns the page, Esc or N skips the whole cutscene, as before.
+
+## 0.4.0 (2026-12-31)
+- The game has a story now. A cutscene at the start shows how the alien crashed near Seattle, how Dr. Doomscroll became his best friend, and what went wrong at the birthday party.
+- A second cutscene after New York ends the demo: the doctor gets away again, and the alien finds his map.
+- Click goes to the next picture, Esc or N skips the whole cutscene.
+- Dr. Doomscroll no longer works for a secret program. Two of his lines, one line in the Portland news and one line on the first map changed to fit the story.
+
 ## 0.3.5 (2026-12-31)
 - The blast wave of the mega beam throws the people around the building through the air. They tumble, bounce, get up and run on, so you can still beam them up.
 - A few more people on every level: 14 instead of 11.
