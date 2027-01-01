@@ -6,7 +6,7 @@
 
 A pixel-art city smasher that runs in your browser. Nothing to install.
 
-**DEMO BUILD 0.5.6** · [What changed](CHANGELOG.md)
+**DEMO BUILD 0.5.7** · [What changed](CHANGELOG.md)
 
 <a href="https://creative-shame.github.io/play-ufo-rampage/"><img src="media/play-button.png" alt="Play now" width="240"></a>
 
