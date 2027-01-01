@@ -2,6 +2,9 @@
 
 The number is on the title screen. The middle number goes up for something new to play (a city, a boss, a feature), the last one for fixes and tuning. 1.0.0 is the first version that is not a demo.
 
+## 0.5.8 (2027-01-01)
+- The title screen says PART ONE: THE USA instead of BOOK 1: THE USA.
+
 ## 0.5.7 (2027-01-01)
 - Opening: the car behind Dr. Doomscroll is the right size next to the doctor. The small tree that stood in its place is gone.
 - Nothing changed in how the game plays.
